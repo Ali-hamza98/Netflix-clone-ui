@@ -9,80 +9,70 @@ const TrendingNow = () => {
       rank: 1,
       title: 'Stranger Things',
       genre: 'Sci-Fi · Horror',
-      image:
-        'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjCQyNPkIar1QCxDyf0Bhh5C1AZtvIVD8LYQ&s',
+      image: '/Netflix-clone-ui/images/strangerThings.png',
     },
     {
       id: 2,
       rank: 2,
       title: 'Wednesday',
       genre: 'Comedy · Mystery',
-      image:
-        'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHDHsfLAMuUX0Cl58x5WWUzcAsUvTgaiwO0w&s',
+      image: '/Netflix-clone-ui/images/Wednesday.png',
     },
     {
       id: 3,
       rank: 3,
       title: 'Squid Game',
       genre: 'Thriller · Drama',
-      image:
-        'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkFTEclBXDehzT6h8G8JeKXP1y2kw8RXjW8A&s',
+      image: '/Netflix-clone-ui/images/SquidGame.png',
     },
     {
       id: 4,
       rank: 4,
       title: 'Money Heist',
       genre: 'Action · Crime',
-      image:
-        'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq2GkPBHKQc2-y26G9zgQnDoUHrW3NNnXHWw&s',
+      image: '/Netflix-clone-ui/images/MoneyHeist.png',
     },
     {
       id: 5,
       rank: 5,
       title: 'The Witcher',
       genre: 'Fantasy · Action',
-      image:
-        'https://m.media-amazon.com/images/M/MV5BOTQzMzNmMzUtODgwNS00YTdhLTg5N2MtOWU1YTc4YWY3NjRlXkEyXkFqcGc@._V1_.jpg',
+      image: '/Netflix-clone-ui/images/TheWitcher.png',
     },
     {
       id: 6,
       rank: 6,
       title: 'Ozark',
       genre: 'Crime · Drama',
-      image:
-        'https://resizing.flixster.com/ybEIj9AiAe_7xPnelQAfSleG0cM=/fit-in/705x460/v2/https://resizing.flixster.com/3ko6zO6791p1QPOXHUI2eCwmHXQ=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMDIyOTBmN2QtMzM0Yi00ODUxLWE0MWYtMmViYWJiOGViZjRkLmpwZw==',
+      image: '/Netflix-clone-ui/images/Ozark.png',
     },
     {
       id: 7,
       rank: 7,
       title: 'Dark',
       genre: 'Sci-Fi · Thriller',
-      image:
-        'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp_bENpN8S0GenzWI2aZU62ZYzJKUwg2NAEg&s',
+      image: '/Netflix-clone-ui/images/Dark.png',
     },
     {
       id: 8,
       rank: 8,
       title: 'Bridgerton',
       genre: 'Romance · Drama',
-      image:
-        'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_DgwSnlnppZ3RWp6jIDHTSZ6uU5WChQ2rbQ&s',
+      image: '/Netflix-clone-ui/images/Bridgerton.png',
     },
     {
       id: 9,
       rank: 9,
       title: 'Narcos',
       genre: 'Crime · Biography',
-      image:
-        'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlDuF40zH7xRaoVFjvUu8U7HVIucB-OiM3ug&s',
+      image: '/Netflix-clone-ui/images/Narcos.png',
     },
     {
       id: 10,
       rank: 10,
       title: 'The Crown',
       genre: 'Drama · History',
-      image:
-        'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBuwMljamwpGHOLc5MDXZfoSbZyG7fiCnrPw&s',
+      image: '/Netflix-clone-ui/images/TheCrown.png',
     },
   ];
 

@@ -7,7 +7,7 @@ const Hero = () => {
   return (
     <div>
       <section className='relative h-screen w-full'>
-        <div className='absolute inset-0 bg-[url("https://www.get-licensed.co.uk/get-daily/wp-content/uploads/2019/08/apps.55787.9007199266246365.687a10a8-4c4a-4a47-8ec5-a95f70d8852d-1024x576.jpg")] bg-cover bg-center'></div>
+        <div className='absolute inset-0 bg-[url("/Netflix-clone-ui/images/Hero-bg.png")] bg-cover bg-center'></div>
         <div className='absolute inset-0 bg-black/65'></div>
         <div className='relative flex z-10 h-full flex-col items-center justify-center text-center px-4 pt-24 sm:pt-28'>
           {/* main-content */}
